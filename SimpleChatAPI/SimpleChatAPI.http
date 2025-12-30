@@ -1,0 +1,6 @@
+@SimpleChatAPI_HostAddress = http://localhost:5289
+
+GET {{SimpleChatAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
